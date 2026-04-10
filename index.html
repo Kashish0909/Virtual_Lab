@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quantum Interferometry Lab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="landing" style="overflow: auto;">
+
+  <!-- ambient glow -->
+  <div class="ambient-glow"></div>
+
+  <div class="landing-grid">
+
+    <!-- TOP: TITLE -->
+    <header class="landing-header">
+      <h1>The Mach–Zehnder Interferometer</h1>
+      <p>
+        A quantum system where <span>path information</span> controls interference
+      </p>
+    </header>
+
+    <!-- MIDDLE: PRINCIPLE (VISUAL STYLE) -->
+   <!-- PRINCIPLE ROW -->
+<section class="principle-row">
+  <div class="principle-box">
+    <h3>Principle</h3>
+    <p>
+      A single photon is split into two paths. When the paths recombine,
+      interference decides the outcome.
+    </p>
+    <p class="emphasis">
+      If which-path information exists, interference vanishes.
+    </p>
+  </div>
+</section>
+
+
+    <!-- BOTTOM: MODE SELECTION -->
+    <section class="mode-panels">
+
+  <!-- Learning Panel -->
+  <div class="mode-panel learning-panel">
+    <h2>Learning Mode</h2>
+    <p class="mode-desc">
+      Build intuition about quantum interference
+    </p>
+
+    <button class="panel-btn learning-btn"
+            onclick="location.href='concept.html'">
+      Enter Learning →
+    </button>
+  </div>
+
+  <!-- Engineering Panel -->
+  <div class="mode-panel engineering-panel">
+    <h2>Engineering Mode</h2>
+    <p class="mode-desc">
+      Design and apply interferometric systems
+    </p>
+
+    <button class="panel-btn engineering-btn"
+            onclick="location.href='engineering.html'">
+      Enter Engineering →
+    </button>
+  </div>
+
+</section>
+
+
+
+  </div>
+
+  <script src="global-sound.js"></script>
+</body>
+</html>
